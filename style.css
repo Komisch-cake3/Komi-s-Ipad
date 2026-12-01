@@ -1,0 +1,13 @@
+body{
+    background: linear-gradient(to right,#ffb2b2, #ffd6ef);
+}
+
+.Widget1{
+    height: 280px;
+    width: 535px;
+    background-color: #ffe6ef;
+    position: absolute;
+    left: 63px;
+    top: 74px;
+    border-radius: 15px;
+}
