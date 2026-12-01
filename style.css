@@ -11,3 +11,13 @@ body{
     top: 74px;
     border-radius: 15px;
 }
+
+.Widget2{
+    width: 750px;
+    height: 117px;
+    background-color: #ffe6ef;
+    position: absolute;
+    left: 641px;
+    top: 74px;
+    border-radius: 15px;
+}
