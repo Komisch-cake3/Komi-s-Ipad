@@ -21,3 +21,13 @@ body{
     top: 74px;
     border-radius: 15px;
 }
+
+.app1{
+    height: 106px;
+    width: 106px;
+    background-color: #ffe6ef;
+    position: absolute;
+    border-radius: 15px;
+    top:242px;
+    left: 690px;
+}
