@@ -1,0 +1,22 @@
+  <div class = "Widget2"></div>
+    <div class = "app1"></div>
+
+    .Widget2{
+    width: 750px;
+    height: 117px;
+    background-color: #ffe6ef;
+    position: absolute;
+    left: 641px;
+    top: 74px;
+    border-radius: 15px;
+}
+
+.app1{
+    height: 106px;
+    width: 106px;
+    background-color: #ffe6ef;
+    position: absolute;
+    border-radius: 15px;
+    top:242px;
+    left: 690px;
+}
