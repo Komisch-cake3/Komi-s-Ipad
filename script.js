@@ -16,6 +16,8 @@ widget1.addEventListener("click", () => {
     if (currentIndex >= widgetImages.length){
         currentIndex = 0;
     }
-}
+
+    widget1.src = widgetImages[currentIndex];
+});
 
 // I tried to reuse my old code and this did not work.. idk how javascript works RAHHH
