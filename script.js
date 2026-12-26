@@ -3,7 +3,14 @@ function changeImage(){
 
     if (displayImage.src.match("images/widget.jpg")){
         displayImage.src = "images/widget1.jpg"
-    } else{
+    } else {
         displayImage.src = "images/widget.jpg"
     }   
+    if (displayImage.src.match("images/widget1.jpg")){
+        displayImage.src = "images/widget2.jpg"
+    } else { 
+        displayImage.src = "images/widget1.jpg"
+    }
 }
+
+// faaaaaaaaa ldfnasdjklfs
