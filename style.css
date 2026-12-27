@@ -21,5 +21,19 @@ body{
     height: 150px;
     width: 690px;
     border-radius: 15px;
-    
+    cursor: pointer;
+}
+
+#app1{
+    height: 100px;
+    width: 100px;
+    border-radius: 15px;
+    background-color: #ffe6ef;
+    position: absolute;
+    left: 700px;
+    top: 280px;
+}
+
+#app1:hover{
+    transform: scale(1.03);
 }
