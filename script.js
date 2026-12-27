@@ -14,3 +14,7 @@ function changeImage(){
     const selectedImage = images[currentImg];
     displayImage.src = selectedImage;
 }
+
+const images2 = [
+    "images/smallwidget.jpg"
+]

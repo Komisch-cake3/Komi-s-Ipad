@@ -13,3 +13,13 @@ body{
     padding-left: -30px;
     cursor: pointer;
 }
+
+#image2{
+    position: absolute;
+    left: 750px;
+    top: 75px;
+    height: 150px;
+    width: 690px;
+    border-radius: 15px;
+    
+}
