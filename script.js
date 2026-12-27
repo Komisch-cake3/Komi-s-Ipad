@@ -16,5 +16,19 @@ function changeImage(){
 }
 
 const images2 = [
-    "images/smallwidget.jpg"
-]
+    "images/smallwidget.jpg",
+    "images/smallwidget1.jpg",
+    "images/smallwidget2.jpg",
+    "images/smallwidget5.jpg",
+    "images/smallwidget6.jpg",
+    "images/smallwidget7.jpg",
+    "images/smallwidet8.jpg"
+];
+
+function changeImage2(){
+    const displayImage = document.getElementById("image2");
+    currentImg = (currentImg + 1) % images2.length;
+    
+    const selectedImage = images2[currentImg];
+    displayImage.src = selectedImage;
+}
