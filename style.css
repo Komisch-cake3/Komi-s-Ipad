@@ -5,21 +5,20 @@ body{
 
 #image1{
     position: absolute;
-    left: 50px;
+    left: 90px;
     top:75px;
     height: 300px;
-    width: 600px;
+    width: 550px;
     border-radius: 15px;
-    padding-left: -30px;
     cursor: pointer;
 }
 
 #image2{
     position: absolute;
-    left: 700px;
+    left: 670px;
     top: 75px;
     height: 150px;
-    width: 690px;
+    width: 650px;
     border-radius: 15px;
     cursor: pointer;
 }
@@ -35,5 +34,159 @@ body{
 }
 
 #app1:hover{
+    transform: scale(1.03);
+}
+
+#app2{
+    height: 100px;
+    width: 100px;
+    border-radius: 15px;
+    background-color: #ffe6ef;
+    position: absolute;
+    left: 850px;
+    top: 280px;
+}
+
+#app2:hover{
+    transform: scale(1.03);
+}
+
+#app3{
+    height: 100px;
+    width: 100px;
+    border-radius: 15px;
+    background-color: #ffe6ef;
+    position: absolute;
+    left: 1000px;
+    top: 280px;
+}
+
+#app3:hover{
+    transform: scale(1.03);
+}
+
+#app4{
+    height: 100px;
+    width: 100px;
+    border-radius: 15px;
+    background-color: #ffe6ef;
+    position: absolute;
+    left: 1150px;
+    top: 280px;
+}
+
+#app4:hover{
+    transform: scale(1.03);
+}
+
+#app5{
+    height: 100px;
+    width: 100px;
+    border-radius: 15px;
+    background-color: #ffe6ef;
+    position: absolute;
+    left: 90px;
+    top: 425px;
+}
+
+#app5:hover{
+    transform: scale(1.03);
+}
+
+#app6{
+    height: 100px;
+    width: 100px;
+    border-radius: 15px;
+    background-color: #ffe6ef;
+    position: absolute;
+    left: 240px;
+    top: 425px;
+}
+
+#app6:hover{
+    transform: scale(1.03);
+}
+
+#app7{
+    height: 100px;
+    width: 100px;
+    border-radius: 15px;
+    background-color: #ffe6ef;
+    position: absolute;
+    left: 390px;
+    top: 425px;
+}
+
+#app7:hover{
+    transform: scale(1.03);
+}
+
+#app8{
+    height: 100px;
+    width: 100px;
+    border-radius: 15px;
+    background-color: #ffe6ef;
+    position: absolute;
+    left: 540px;
+    top: 425px;
+}
+
+#app8:hover{
+    transform: scale(1.03);
+}
+
+#app9{
+    height: 100px;
+    width: 100px;
+    border-radius: 15px;
+    background-color: #ffe6ef;
+    position: absolute;
+    left: 700px;
+    top: 425px;
+}
+
+#app9:hover{
+    transform: scale(1.03);
+}
+
+#app10{
+    height: 100px;
+    width: 100px;
+    border-radius: 15px;
+    background-color: #ffe6ef;
+    position: absolute;
+    left: 850px;
+    top: 425px;
+}
+
+#app10:hover{
+    transform: scale(1.03);
+}
+
+#app11{
+    height: 100px;
+    width: 100px;
+    border-radius: 15px;
+    background-color: #ffe6ef;
+    position: absolute;
+    left: 1000px;
+    top: 425px;
+}
+
+#app11:hover{
+    transform: scale(1.03);
+}
+
+#app12{
+    height: 100px;
+    width: 100px;
+    border-radius: 15px;
+    background-color: #ffe6ef;
+    position: absolute;
+    left: 1150px;
+    top: 425px;
+}
+
+#app12:hover{
     transform: scale(1.03);
 }
